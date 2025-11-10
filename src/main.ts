@@ -21,7 +21,6 @@ async function bootstrap() {
   app.use(helmetConfig());
   app.enableCors(corsConfig);
 
-  // Static + EJS
   app.useStaticAssets(join(__dirname, '..', 'public'));
   app.setViewEngine('ejs');
   app.setBaseViewsDir(join(__dirname, '..', 'views'));
